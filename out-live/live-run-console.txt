@@ -1,0 +1,8 @@
+Records packed: 300
+Estimated packed tokens (chars/4, an estimate): 52356
+Mode: live
+Findings claimed: 20
+Findings verified: 20
+Findings dropped: 0
+Report: out-live/audit_report.md
+Ledger: out-live/verification_ledger.json

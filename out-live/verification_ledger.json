@@ -1,0 +1,216 @@
+{
+  "meta": {
+    "corpus": "examples/demo_corpus.jsonl",
+    "record_count": 300,
+    "estimated_tokens": 52356,
+    "mode": "live",
+    "model": "subq-savant-1.4"
+  },
+  "counts": {
+    "claimed": 20,
+    "verified": 20,
+    "dropped": 0
+  },
+  "verdicts": [
+    {
+      "type": "contested_attribution",
+      "record_ids": [
+        "demo-0001",
+        "demo-0286"
+      ],
+      "claim": "The Portside warehouse fire (incident 001) is attributed to a utility operator in demo-0001 and to a cultural institution in demo-0286.",
+      "status": "verified",
+      "reasons": []
+    },
+    {
+      "type": "contested_attribution",
+      "record_ids": [
+        "demo-0002",
+        "demo-0287"
+      ],
+      "claim": "The Portside bridge inspection (incident 002) is attributed to a civic group in demo-0002 and to a health provider in demo-0287.",
+      "status": "verified",
+      "reasons": []
+    },
+    {
+      "type": "contested_attribution",
+      "record_ids": [
+        "demo-0003",
+        "demo-0288"
+      ],
+      "claim": "The Portside road closure (incident 003) is attributed to a cultural institution in demo-0003 and to a state actor in demo-0288.",
+      "status": "verified",
+      "reasons": []
+    },
+    {
+      "type": "contested_attribution",
+      "record_ids": [
+        "demo-0004",
+        "demo-0289"
+      ],
+      "claim": "The Portside public ceremony (incident 004) is attributed to a civic group in demo-0004 and to a utility operator in demo-0289.",
+      "status": "verified",
+      "reasons": []
+    },
+    {
+      "type": "contested_attribution",
+      "record_ids": [
+        "demo-0005",
+        "demo-0290"
+      ],
+      "claim": "The Portside power outage (incident 005) is attributed to a transport operator in demo-0005 and to a state actor in demo-0290.",
+      "status": "verified",
+      "reasons": []
+    },
+    {
+      "type": "contested_attribution",
+      "record_ids": [
+        "demo-0006",
+        "demo-0291"
+      ],
+      "claim": "The Portside ferry suspension (incident 006) is attributed to a civic group in demo-0006 and to an unknown actor in demo-0291.",
+      "status": "verified",
+      "reasons": []
+    },
+    {
+      "type": "timeline_contradiction",
+      "record_ids": [
+        "demo-0021",
+        "demo-0292"
+      ],
+      "claim": "Milltown ferry suspension incident 021 is dated 2024-03-30 in demo-0021 and 2024-06-10 in demo-0292.",
+      "status": "verified",
+      "reasons": []
+    },
+    {
+      "type": "timeline_contradiction",
+      "record_ids": [
+        "demo-0022",
+        "demo-0293"
+      ],
+      "claim": "Milltown clinic opening incident 022 is dated 2024-07-11 in demo-0022 and 2024-09-07 in demo-0293.",
+      "status": "verified",
+      "reasons": []
+    },
+    {
+      "type": "timeline_contradiction",
+      "record_ids": [
+        "demo-0023",
+        "demo-0294"
+      ],
+      "claim": "Milltown festival parade incident 023 is dated 2024-05-16 in demo-0023 and 2024-07-15 in demo-0294.",
+      "status": "verified",
+      "reasons": []
+    },
+    {
+      "type": "timeline_contradiction",
+      "record_ids": [
+        "demo-0024",
+        "demo-0295"
+      ],
+      "claim": "Milltown archive donation incident 024 is dated 2024-01-12 in demo-0024 and 2024-03-04 in demo-0295.",
+      "status": "verified",
+      "reasons": []
+    },
+    {
+      "type": "grade_inconsistency",
+      "record_ids": [
+        "demo-0031",
+        "demo-0296"
+      ],
+      "claim": "Hillcrest warehouse fire incident 031 carries evidence grade B in demo-0031 and grade C in demo-0296.",
+      "status": "verified",
+      "reasons": []
+    },
+    {
+      "type": "grade_inconsistency",
+      "record_ids": [
+        "demo-0032",
+        "demo-0297"
+      ],
+      "claim": "Hillcrest bridge inspection incident 032 carries evidence grade B in demo-0032 and grade A in demo-0297.",
+      "status": "verified",
+      "reasons": []
+    },
+    {
+      "type": "grade_inconsistency",
+      "record_ids": [
+        "demo-0033",
+        "demo-0298"
+      ],
+      "claim": "Hillcrest road closure incident 033 carries evidence grade C in demo-0033 and grade A in demo-0298.",
+      "status": "verified",
+      "reasons": []
+    },
+    {
+      "type": "grade_inconsistency",
+      "record_ids": [
+        "demo-0034",
+        "demo-0299"
+      ],
+      "claim": "Hillcrest public ceremony incident 034 carries evidence grade A in demo-0034 and grade C in demo-0299.",
+      "status": "verified",
+      "reasons": []
+    },
+    {
+      "type": "grade_inconsistency",
+      "record_ids": [
+        "demo-0035",
+        "demo-0300"
+      ],
+      "claim": "Hillcrest power outage incident 035 carries evidence grade A in demo-0035 and grade C in demo-0300.",
+      "status": "verified",
+      "reasons": []
+    },
+    {
+      "type": "shared_source_anomaly",
+      "record_ids": [
+        "demo-0011",
+        "demo-0012"
+      ],
+      "claim": "A school vote (demo-0011) and a convoy movement (demo-0012) are different events but cite the same source.",
+      "status": "verified",
+      "reasons": []
+    },
+    {
+      "type": "shared_source_anomaly",
+      "record_ids": [
+        "demo-0013",
+        "demo-0014"
+      ],
+      "claim": "A storm damage survey (demo-0013) and a rail service delay (demo-0014) are different events but cite the same source.",
+      "status": "verified",
+      "reasons": []
+    },
+    {
+      "type": "shared_source_anomaly",
+      "record_ids": [
+        "demo-0015",
+        "demo-0016"
+      ],
+      "claim": "A Portside market reopening (demo-0015) and a Milltown warehouse fire (demo-0016) are different events but cite the same source.",
+      "status": "verified",
+      "reasons": []
+    },
+    {
+      "type": "shared_source_anomaly",
+      "record_ids": [
+        "demo-0017",
+        "demo-0018"
+      ],
+      "claim": "A Milltown bridge inspection (demo-0017) and a Milltown road closure (demo-0018) are different events but cite the same source.",
+      "status": "verified",
+      "reasons": []
+    },
+    {
+      "type": "shared_source_anomaly",
+      "record_ids": [
+        "demo-0019",
+        "demo-0020"
+      ],
+      "claim": "A Milltown public ceremony (demo-0019) and a Milltown power outage (demo-0020) are different events but cite the same source.",
+      "status": "verified",
+      "reasons": []
+    }
+  ]
+}

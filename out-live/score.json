@@ -1,0 +1,61 @@
+{
+  "ledger_counts": {
+    "claimed": 20,
+    "verified": 20,
+    "dropped": 0
+  },
+  "planted_total": 20,
+  "planted_caught_exact_type": 14,
+  "planted_caught_pair_retyped": [
+    {
+      "planted_type": "duplicate_or_conflicting_record",
+      "found_type": "contested_attribution",
+      "record_ids": [
+        "demo-0001",
+        "demo-0286"
+      ]
+    },
+    {
+      "planted_type": "duplicate_or_conflicting_record",
+      "found_type": "contested_attribution",
+      "record_ids": [
+        "demo-0002",
+        "demo-0287"
+      ]
+    },
+    {
+      "planted_type": "duplicate_or_conflicting_record",
+      "found_type": "contested_attribution",
+      "record_ids": [
+        "demo-0003",
+        "demo-0288"
+      ]
+    },
+    {
+      "planted_type": "duplicate_or_conflicting_record",
+      "found_type": "contested_attribution",
+      "record_ids": [
+        "demo-0004",
+        "demo-0289"
+      ]
+    },
+    {
+      "planted_type": "duplicate_or_conflicting_record",
+      "found_type": "contested_attribution",
+      "record_ids": [
+        "demo-0005",
+        "demo-0290"
+      ]
+    },
+    {
+      "planted_type": "duplicate_or_conflicting_record",
+      "found_type": "contested_attribution",
+      "record_ids": [
+        "demo-0006",
+        "demo-0291"
+      ]
+    }
+  ],
+  "planted_missed": [],
+  "verified_matching_no_planted_issue": []
+}

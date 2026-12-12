@@ -1,0 +1,9 @@
+OFFLINE SAMPLE RUN — sample corpus, sample findings; live run pending
+Records packed: 14
+Estimated packed tokens (chars/4, an estimate): 1164
+Mode: offline
+Findings claimed: 6
+Findings verified: 4
+Findings dropped: 2
+Report: out/audit_report.md
+Ledger: out/verification_ledger.json

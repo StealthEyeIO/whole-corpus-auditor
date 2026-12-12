@@ -1,0 +1,169 @@
+{
+  "synthetic": true,
+  "seed": 20261212,
+  "generator": "tools/make_demo_corpus.py",
+  "record_count": 300,
+  "issue_count": 20,
+  "issues": [
+    {
+      "type": "duplicate_or_conflicting_record",
+      "record_ids": [
+        "demo-0001",
+        "demo-0286"
+      ],
+      "note": "Same incident re-entered under a new id with a different actor_type label."
+    },
+    {
+      "type": "duplicate_or_conflicting_record",
+      "record_ids": [
+        "demo-0002",
+        "demo-0287"
+      ],
+      "note": "Same incident re-entered under a new id with a different actor_type label."
+    },
+    {
+      "type": "duplicate_or_conflicting_record",
+      "record_ids": [
+        "demo-0003",
+        "demo-0288"
+      ],
+      "note": "Same incident re-entered under a new id with a different actor_type label."
+    },
+    {
+      "type": "duplicate_or_conflicting_record",
+      "record_ids": [
+        "demo-0004",
+        "demo-0289"
+      ],
+      "note": "Same incident re-entered under a new id with a different actor_type label."
+    },
+    {
+      "type": "duplicate_or_conflicting_record",
+      "record_ids": [
+        "demo-0005",
+        "demo-0290"
+      ],
+      "note": "Same incident re-entered under a new id with a different actor_type label."
+    },
+    {
+      "type": "duplicate_or_conflicting_record",
+      "record_ids": [
+        "demo-0006",
+        "demo-0291"
+      ],
+      "note": "Same incident re-entered under a new id with a different actor_type label."
+    },
+    {
+      "type": "shared_source_anomaly",
+      "record_ids": [
+        "demo-0011",
+        "demo-0012"
+      ],
+      "note": "One source URL cited by two records describing different events."
+    },
+    {
+      "type": "shared_source_anomaly",
+      "record_ids": [
+        "demo-0013",
+        "demo-0014"
+      ],
+      "note": "One source URL cited by two records describing different events."
+    },
+    {
+      "type": "shared_source_anomaly",
+      "record_ids": [
+        "demo-0015",
+        "demo-0016"
+      ],
+      "note": "One source URL cited by two records describing different events."
+    },
+    {
+      "type": "shared_source_anomaly",
+      "record_ids": [
+        "demo-0017",
+        "demo-0018"
+      ],
+      "note": "One source URL cited by two records describing different events."
+    },
+    {
+      "type": "shared_source_anomaly",
+      "record_ids": [
+        "demo-0019",
+        "demo-0020"
+      ],
+      "note": "One source URL cited by two records describing different events."
+    },
+    {
+      "type": "timeline_contradiction",
+      "record_ids": [
+        "demo-0021",
+        "demo-0292"
+      ],
+      "note": "Same event with dates more than 30 days apart."
+    },
+    {
+      "type": "timeline_contradiction",
+      "record_ids": [
+        "demo-0022",
+        "demo-0293"
+      ],
+      "note": "Same event with dates more than 30 days apart."
+    },
+    {
+      "type": "timeline_contradiction",
+      "record_ids": [
+        "demo-0023",
+        "demo-0294"
+      ],
+      "note": "Same event with dates more than 30 days apart."
+    },
+    {
+      "type": "timeline_contradiction",
+      "record_ids": [
+        "demo-0024",
+        "demo-0295"
+      ],
+      "note": "Same event with dates more than 30 days apart."
+    },
+    {
+      "type": "grade_inconsistency",
+      "record_ids": [
+        "demo-0031",
+        "demo-0296"
+      ],
+      "note": "Near-identical description text with a different evidence_grade."
+    },
+    {
+      "type": "grade_inconsistency",
+      "record_ids": [
+        "demo-0032",
+        "demo-0297"
+      ],
+      "note": "Near-identical description text with a different evidence_grade."
+    },
+    {
+      "type": "grade_inconsistency",
+      "record_ids": [
+        "demo-0033",
+        "demo-0298"
+      ],
+      "note": "Near-identical description text with a different evidence_grade."
+    },
+    {
+      "type": "grade_inconsistency",
+      "record_ids": [
+        "demo-0034",
+        "demo-0299"
+      ],
+      "note": "Near-identical description text with a different evidence_grade."
+    },
+    {
+      "type": "grade_inconsistency",
+      "record_ids": [
+        "demo-0035",
+        "demo-0300"
+      ],
+      "note": "Near-identical description text with a different evidence_grade."
+    }
+  ]
+}
